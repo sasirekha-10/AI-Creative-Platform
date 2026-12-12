@@ -1,0 +1,26 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded and generated images
+backend/uploads/
+backend/generated/
+
+# Node dependencies and build files
+node_modules/
+dist/
+
+# Editor and OS
+.vscode/
+.DS_Store
