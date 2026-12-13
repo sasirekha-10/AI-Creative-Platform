@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://ai-creative-platform-ya5u.onrender.com";
 const OWNER_ID = 1;
 
 function App() {
